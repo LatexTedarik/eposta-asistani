@@ -1,0 +1,5 @@
+.env
+token.json
+__pycache__/
+*.pyc
+dry_run_raporu.json
